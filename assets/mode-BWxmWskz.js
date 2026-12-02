@@ -1,0 +1,1 @@
+var e={operation:null};function t(e,t){if(t===1)return e;let n={};for(let[r,i]of Object.entries(e))n[r]=i>0?Math.max(1,Math.round(i*t)):0;return n}export{t as n,e as t};
